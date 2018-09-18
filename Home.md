@@ -2,6 +2,9 @@
 
 ### Here in this wiki is a week by week record and portfolio of all of my work in the Dos Pueblos Engineering Academy in the 2018-2019 school year.
 
-[Week 2: 8/27/18 - 8/31/18](https://github.com/lglik/Portfolio/wiki/Week-Two)
+[Week 2: 8/29/18 - 9/4/18](https://github.com/lglik/Portfolio/wiki/Week-Two)
 
-[Week 3: 9/4/18 - 9/7/18](https://github.com/lglik/Portfolio/wiki/Week-Three)
+[Week 3: 9/5/18 - 9/11/18](https://github.com/lglik/Portfolio/wiki/Week-Three)
+
+[Week 4: 9/12/18 - 9/18/18](https://github.com/lglik/Portfolio/wiki/Week-Four)
+
