@@ -6,10 +6,10 @@ Absent
 Absent
 
 ## Day Three:
-
+Absent
 
 ## Day Four:
-
+Absent
 
 ## Day Five:
 
