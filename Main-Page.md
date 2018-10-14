@@ -11,4 +11,6 @@
 
 [Week 6: 9/26/18 - 10/02/18](https://github.com/lglik/Portfolio/wiki/Week-Six)
 
-[Week 7: 10/03/18 - 10/08/18](https://github.com/lglik/Portfolio/wiki/Week-Seven)
+[Week 7: 10/03/18 - 10/09/18](https://github.com/lglik/Portfolio/wiki/Week-Seven)
+
+[Week 8: 10/10/18 - 10/16/18](https://github.com/lglik/Portfolio/wiki/Week-Eight)
