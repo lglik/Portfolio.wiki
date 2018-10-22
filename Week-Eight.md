@@ -11,6 +11,9 @@ Because of the backflow of current when the electromagnets are turned off, the p
 
 ## Day Four:
 
+Became fluent with using the code
+cut wires to length and twisted them together. very Very carefully took the heat shrink off the batteries
+learned how to crimp ring terminals to ends of wires
 
 ## Day Five:
-
+Crimped all of the ring terminals and very carefully connected the wires to the batteries trying not to shock myself.
