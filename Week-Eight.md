@@ -11,9 +11,7 @@ Because of the backflow of current when the electromagnets are turned off, the p
 
 ## Day Four:
 
-Became fluent with using the code
-cut wires to length and twisted them together. very Very carefully took the heat shrink off the batteries
-learned how to crimp ring terminals to ends of wires
+I explored the code further today to really understand how it works. Some of the existing code is not that great, but given the small time frame before the project will be sent to a museum, it didn't really make sense for me to change it.I made some changes that I think are improvements to the GUI. The first step of the hardware modifications was to cut off the heat shrink on the batteries, attach new wires to the leads, and put new heat I started the first step of the hardware modifications by starting to take the heat shrink off the batteries. I learned that the batteries are quite powerful, so much so that they could even be used for welding! This knowledge made cutting off the heat shrink and exposing the batteries even more terrifying. 
 
 ## Day Five:
-Crimped all of the ring terminals and very carefully connected the wires to the batteries trying not to shock myself.
+The wire attach to the battery by putting a nut and bolt through both a ring terminal on the end of the wire and one of the leads on the battery. I learned how to use a new crimper and to crimp ring terminals on the ends of wires. I measured out the length the wires would have to be roughly and cut 4 wires to that length with 2 wires for each battery. I also twisted the wires together using a power drill to make everything a bit cleaner. I crimped the wires and then attached them very carefully to the batteries. This step was a bit dangerous since the wrench I was suing on the batteries was solid metal and if it touched both ends, I could have hurt myself badly.
