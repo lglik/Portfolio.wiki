@@ -13,7 +13,10 @@ installed board
 tested that pi detects it
 
 ## Day Four:
-
+Spent whole day on 12c get, set and trying to use the temp sensor
 
 ## Day Five:
 
+Worked on ramping magnets up and down 
+added conditional statements
+troubleshoot how to use that code
