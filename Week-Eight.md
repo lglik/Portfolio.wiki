@@ -19,4 +19,5 @@ I explored the code further today to really understand how it works. Some of the
 ## Day Five:
 The wire attach to the battery by putting a nut and bolt through both a ring terminal on the end of the wire and one of the leads on the battery. I learned how to use a new crimper and to crimp ring terminals on the ends of wires. I measured out the length the wires would have to be roughly and cut 4 wires to that length with 2 wires for each battery. I also twisted the wires together using a power drill to make everything a bit cleaner. I crimped the wires and then attached them very carefully to the batteries. This step was a bit dangerous since the wrench I was suing on the batteries was solid metal and if it touched both ends, I could have hurt myself badly.
 
-
+![Image 2](https://raw.github.com/lglik/Portfolio/master/IMG_7994.jpg)
+The two pairs of batteries
