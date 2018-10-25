@@ -1,16 +1,15 @@
 ### 10/17/18 - 10/23/18
 ## Day One:
-Other person had started it, but I worked on assembling the board by adding resistors wires, connectors, and pins
+While I had been working on making and connecting wires to the lead's of the batteries, other people had started to make the board that would monitor the energy stored in each battery. When I finished with the wires, I took over the job of making that board. I first soldered some pins onto the board to enable I2C with the Pi. I also learned how to wrap wires using a special tool to connect two pins on a board. I connected the address pin and the Vdd pin so that the board would have the desired I2C address. I also soldered on connectors on the two opposite sides of the board for the two pairs of batteries.
 
 ## Day Two:
-learned how to crimp wires in a new way and make a new connector
-learned how to wrap wires to connect pins on a board 
-finished crimping
+I began to work on connecting the board to the project. The board would be connected to the end of a chain of I2C devices. I used a new type of crimping to create two six-pin connectors with wires between them for I2C communication. I did a lot more wire wrapping and crimping and was ultimately able to finish assembling the board and connect it to one of the motor controllers attached to the electromagnet. It was great to finally have the board, the wires, and all the new hardware for the project finished.
+
+![Image 1](https://github.com/lglik/Portfolio/blob/master/IMG_7996.jpg)
+The finished battery monitoring board
 
 ## Day Three:
-moved tables
-installed board
-tested that pi detects it
+There was an open house planned for the next day, so the whole programming team worked to get the room ready for that. We moved the tables and projects around so that there was only one path through the room and the touchscreens were on the opposite side of the projects so visitors could not use them. We got as many projects as we could working to show to families. After that, I helped drill and tap some holes in the acrylic that the motor controllers for the electromagnets are on. This location was picked so we could mount the power monitoring board there. That board uses I2C to connect back to the Pi, and by placing it next to the motor controllers which also have I2C, we could add it on to the end of the chain of I2C devices. Once I plugged it in, I used the command i2cdetct -y 1 to check that the Pi detected the board and that the board was at the expected address.
 
 ## Day Four:
 Spent whole day on 12c get, set and trying to use the temp sensor
