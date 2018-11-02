@@ -13,7 +13,7 @@ I continued to do some code restructuring using PyCharm. I had been trying to ge
 
 ![Image 1](https://raw.github.com/lglik/Portfolio/master/IMG_8042.jpg)
 
-The GUI layout for making a fram for the magnetic trees show.
+The GUI layout for making a frame of the magnetic trees show.
 
 ## Day Five:
 absent
