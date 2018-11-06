@@ -10,4 +10,10 @@ I spent some time helping move project to the truck, lifting them in using the p
 
 ## Day Four:
 
+This morning, the group of students who went to the bay area returned with all of the projects. I spent the first half of the day helping unload the truck and moving the projects back into P-1. I then connected the surface tablet to the project and checked that everything still works. Unfortunately, all the iron filings had shifted to one side of the project so the dome will have to back taken off, and the iron filings manually moved back. I worked some more on the schematic. I added in all of the magnetic trees and the motor controllers hooked up to them. I also went through the code and found out which I2C addresses correspond to which pieces of hardware and added that information to the schematic. I removed the dome and used a brush as well as my hands (in rubber gloves) to redistribute the filings. I also discovered that some some of the magnets are not glued in place and others are glued in upside down which will be something to fix later.
+
+![Image 1](https://raw.github.com/lglik/Portfolio/master/I2CSchematic.PNG)
+
+The schematic for how the 16-channel I2C bus, motor controllers, and magnetic trees connect to each other.
+
 ## Day Five:
