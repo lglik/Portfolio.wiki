@@ -17,3 +17,4 @@ This morning, the group of students who went to the bay area returned with all o
 The schematic for how the 16-channel I2C bus, motor controllers, and magnetic trees connect to each other.
 
 ## Day Five:
+Absent.
