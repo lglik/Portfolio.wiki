@@ -4,7 +4,11 @@ Today, I continued to work on the block diagram for the Magnetic Trees project. 
 
 ## Day Two:
 
+I finished up my work on the block diagram and went through what I did with Mr. Harlow. He approved of what I made and said it was done. I shifted back to working on making the magnetic trees move more slowly. First, I looked at the code for the set_pwm function which I found the definition for in the code file for the motor controller. The value inputted into the function had different bitwise operations done to it and then passed on to 4 different registers in the motor controller. I spent some time reviewing bitwise operations and figured out that the 2 different operations split the value into two separate bytes, that are sent to 4 different registers. I looked through the extensive documentation online for how the motor controller works and was able to figure out that for PWM, the two bytes are the on-time and the off-time of the magnetic tree. I could then extrapolate from this knowledge how I could write could to adjust the PWM slowly. I began more on some tests code that would be separate from the existing code for the magnetic tree project.
+
 ## Day Three:
+
+absent
 
 ## Day Four:
 
