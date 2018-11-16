@@ -12,8 +12,8 @@ Absent.
 
 ## Day Four:
 
-I continued to work on the test code. I decided to try to get just one tree to go from out to in slowly. I discovered that this could be done by incrementing and decrementing the off-time value that is passed to the motor controller. After a lot of trial and error, I was able to successfully get the tree to move slowly. To go from out to in, the PWM must go from the max value to zero, switch direction, and then go back to the high value. I was able to get the PWM values to change as I wanted them to. However, I currently am not able to change the direction. So instead of going from out to in, the tree goes from out to off to out again. I believe this is because the documented direction pin is incorrect. I will need to do further tests to determine if this is correct.
+No school.
 
 ## Day Five:
 
-Absent.
+I continued to work on the test code. I decided to try to get just one tree to go from out to in slowly. I discovered that this could be done by incrementing and decrementing the off-time value that is passed to the motor controller. After a lot of trial and error, I was able to successfully get the tree to move slowly. To go from out to in, the PWM must go from the max value to zero, switch direction, and then go back to the high value. I was able to get the PWM values to change as I wanted them to. However, I currently am not able to change the direction. So instead of going from out to in, the tree goes from out to off to out again. I believe this is because the documented direction pin is incorrect. I will need to do further tests to determine if this is correct.
