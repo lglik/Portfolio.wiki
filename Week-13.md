@@ -9,14 +9,16 @@ Today, I was able to successfully change the direction of the current going thro
 
 ## Day Three:
 
-I continued to work on writing code to ramp the PWM values of the magnets. I had already made it so that I could tell the magnets to move between certain predetermined states, where I was hard coding what PWM values it should go to. today, I wrote code that calculates how fast and between which the values the PWM should change in order to change to a specified state. during this process I discovered that unfortunately, no matter what code I write, it is likely filings will be flung off from the magnets, because there is no way to save what state each one was in when the project was turned off. I also made a lot of my code into methods to make the code easier to understand and shorter. I made functions for switching direction, setting speed and turning all of the magnets, not just one at a time, to a certain state. It was really great to finally have all of this working after so many weeks. The next step is to actually move over and implement this code into the main.py file for the project. At some point, I will also need to figure out what the fasted speed is that the magnets can change PWM values at without filings being flung off.
+I continued to work on writing code to ramp the PWM values of the magnets. I had already made it so that I could tell the magnets to move between certain predetermined states, where I was hard coding what PWM values it should go to. today, I wrote code that calculates how fast and between which the values the PWM should change in order to change to a specified state. during this process I discovered that unfortunately, no matter what code I write, it is likely filings will be flung off from the magnets, because there is no way to save what state each one was in when the project was turned off. I also made a lot of my code into methods to make the code easier to understand and shorter. I made functions for switching direction, setting speed and turning all of the magnets, not just one at a time, to a certain state. It was really great to finally have all of this working after so many weeks. The next step is to actually move over and implement this code into the main.py file for the project. At some point, I will also need to figure out what the fastest speed is that the magnets can change PWM values at without filings being flung off.
+
+![Image 1](https://raw.github.com/lglik/Portfolio/master/images/In.PNG)
+
+The code that changes a magnet from any state to the "in" position
 
 ### No School until 11/26
 
 ## Day Four:
 Instead of actually moving over all of the code for making the PWM values change more slowly, I just imported the code. I replaced the old code for changing the states with function calls to the new code. Amazingly, with the addition of just those three lines of code, everything worked perfectly. The whole project runs as normal but the trees can be made to move at any desired speed. The next issue I wanted to address was that in the design scene, when a tree to pressed, the magnet that actually changes is on the opposite side of the project. I spent a while learning how the Kivy graphic was made and how it used the touch input to change the state of the magnet. In the end, I simply changed the code so that each row of trees on the screen was generated from left to right instead of right to left. This fixed the issue. I also added a wire to the project that connects the ground of both of the batteries which should make it so that I can actually detect what the voltage of each one is.
-
-
 
 ## Day Five:
 
