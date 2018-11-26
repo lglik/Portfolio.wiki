@@ -14,6 +14,8 @@ I continued to work on writing code to ramp the PWM values of the magnets. I had
 ### No School until 11/26
 
 ## Day Four:
+Instead of actually moving over all of the code for making the PWM values change more slowly, I just imported the code. I replaced the old code for changing the states with function calls to the new code. Amazingly, with the addition of just those three lines of code, everything worked perfectly. The whole project runs as normal but the trees can be made to move at any desired speed. The next issue I wanted to address was that in the design scene, when a tree to pressed, the magnet that actually changes is on the opposite side of the project. I spent a while learning how the Kivy graphic was made and how it used the touch input to change the state of the magnet. In the end, I simply changed the code so that each row of trees on the screen was generated from left to right instead of right to left. This fixed the issue. I also added a wire to the project that connects the ground of both of the batteries which should make it so that I can actually detect what the voltage of each one is.
+
 
 
 ## Day Five:
