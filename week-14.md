@@ -9,7 +9,7 @@ There were two issue with my approach of using the threading library. One, was t
 
 ## Day Three:
 
-
+First, I started with waiting on the info scene for a couple of seconds which would obviously be very noticeable to a user. Then, I ran the program many times until I empirically determined that a wait 0.05 seconds would work without crashing. This shift to the info scene is so fast and the break in movement of the trees so quick, that it is nearly impossible for the user to notice. After finishing the code for this, I decided to improve the admin scene. Previously, there were two hidden buttons on the main screen that needed to be pressed in a certain order, at which point full and unrestricted access to the admin screen was granted. I worked to make access more standardized and secured by making it so there was only one button, in the usual corner, which was much smaller than before. I then added some more files and code from other projects. Now, when this one button was pressed, the project would move to a scene that had a keypad and only when the correct code is entered will the project move to the admin scene. 
 
 ## Day Four:
 
