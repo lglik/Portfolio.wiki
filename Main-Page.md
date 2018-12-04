@@ -23,4 +23,6 @@
 
 [Week 12: 11/07/18 - 11/13/18](https://github.com/lglik/Portfolio/wiki/Week-12)
 
-[Week 13: 11/14/18 - 11/20/18](https://github.com/lglik/Portfolio/wiki/Week-13)
+[Week 13: 11/14/18 - 11/27/18](https://github.com/lglik/Portfolio/wiki/Week-13)
+
+[Week 14: 11/28/18 - 12/04/18](https://github.com/lglik/Portfolio/wiki/Week-14)
