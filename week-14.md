@@ -5,7 +5,7 @@ When experimenting with changing the battery while the project was running, I qu
 
 ## Day Two:
 
-
+There were two issue with my approach of using the threading library. One, was that this thread would crash the project if it did not somehow happen to be on the information scene when the check happened. The other, was that this thread used way too many resources, slowing the project down to unacceptable speeds. I decided that threading just wasn’t going to work for this application and decided to try to use Kivy’s clock library instead. The ivy clock library allows for the scheduling of events over time intervals. This worked really well for what I was trying to do but still did not fix the temporary power loss issue. I added more code to the event I had scheduled that would first switch the scene to the info scene, check and update the batteries, and then switch back the scene it was on before. This would, without ever crashing, regularly check and update the batteries, however, this would be quite annoying for the user. I tried to just have the scene change instantly back once the batteries had been checked but this would crash the project. I can only assume that it takes a fraction of a second between when power is sent to the I2C devices and when they start sending back information. 
 
 ## Day Three:
 
