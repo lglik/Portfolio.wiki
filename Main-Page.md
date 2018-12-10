@@ -27,4 +27,6 @@
 
 [Week 14: 11/28/18 - 12/04/18](https://github.com/lglik/Portfolio/wiki/Week-14)
 
-[Week 15: 12/05/18 - 12/11/18](https://github.com/lglik/Portfolio/wiki/Week-15)
+[Week 15: 12/05/18 - 12/7/18](https://github.com/lglik/Portfolio/wiki/week-15-(Presentation-to-other-grades))
+
+[Week 16: 12/10/18 - 12/14/18](https://github.com/lglik/Portfolio/wiki/week-16)
