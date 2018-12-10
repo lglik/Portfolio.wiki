@@ -1,4 +1,4 @@
-# Mechtranocis Year So Far
+# Mechtronics Year So Far
 ## Learned key concepts
 * Reviewed Python / helped set up Pi configurations
 * Learned kivy - pong
