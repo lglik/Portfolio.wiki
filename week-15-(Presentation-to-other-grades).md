@@ -16,7 +16,7 @@ _The pong game I created in Kivy by following a tutorial_
 * Learned to use/navigate Raspbian and Linux
 
 ## Practiced concepts and learned some electrical engineering
-* Helped with electrical hardware hookup, soldering for robotic arm a perpetual motion machine projects
+* Helped with electrical hardware hookup, soldering for the robotic arm and perpetual motion machine projects
 * Learned how to use software and hardware to control robotic arm and perpetual motion machine
 
 ## Started to work on finishing the Magnetic Dancing Trees project
