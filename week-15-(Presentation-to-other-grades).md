@@ -1,7 +1,17 @@
 # Mechtronics Year So Far
 ## Learned key concepts
 * Reviewed Python / helped set up Pi configurations
+
+![Image 1](https://raw.github.com/lglik/Portfolio/master/images/piConfig.png)
+
+_The fully assembled setup for a Raspberyy Pi configuration_
+
 * Learned kivy - pong
+
+![Image 2](https://raw.github.com/lglik/Portfolio/master/images/pong.jpg)
+
+_The pong game I created in Kivy by following a tutorial_
+
 * Learned how to use Git and GitHub
 * Learned to use / navigate Raspbian and Linux
 
