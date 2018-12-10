@@ -22,7 +22,7 @@ _The pong game I created in Kivy by following a tutorial_
 ![Image 3](https://raw.github.com/lglik/Portfolio/master/images/portSensors.jpeg)
 
 _A robotic arm and the ports for the proximity sensors on it_
-
+Screen Shot 2018-12-09 at 7.52.34 PM.png
 ## Started to work on finishing the Magnetic Dancing Trees project
 * familiarized self with the project
 * added wiring and made a board to detect the voltage of the batteries
