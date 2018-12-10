@@ -19,6 +19,10 @@ _The pong game I created in Kivy by following a tutorial_
 * Helped with electrical hardware hookup, soldering for the robotic arm and perpetual motion machine projects
 * Learned how to use software and hardware to control robotic arm and perpetual motion machine
 
+![Image 3](https://raw.github.com/lglik/Portfolio/master/images/portSensors.jpeg)
+
+_A robotic arm and the ports for the proximity sensors on it_
+
 ## Started to work on finishing the Magnetic Dancing Trees project
 * familiarized self with the project
 * added wiring and made a board to detect the voltage of the batteries
