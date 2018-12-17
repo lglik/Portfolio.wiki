@@ -4,12 +4,18 @@ I decided to try adding neodymium magnets to the trees. Neodymium magnets are st
 
 ## Day Two: 
 
+An interesting idea I tried out was to place a small slim neodymium magnet inside a column of soft iron. There wasn't any particular reason that this might work better, but it was a creative idea suggested by one of the teachers that at the very least should be interesting to experiment with. I created such as setup, and, almost comically, when I tried to put the filings on the column, almost all of them fell off. Some filings stayed on the very top, but the sides of the soft iron column seemed completely void of any electromagnetic field. The filings that stayed on the top also did not move a whole lot when the electromagnet switched the direction of its field. While, this did not work very well, I was not particularly discouraged since I knew that a lot of trial and error would be needed to improve the project.
+
 
 ## Day Three:
 
+I started my day off with presenting to the Juniors again. I talked about my experience in Mechatronics, what senior year is like, and what the software development team does. 
 
 ## Day Four:
 
 
+The conclusion was reached that this new magnet worked well enough that all of the old ones should be switched out. Also, it was decided that a larger piece of acrylic should be made to cover all of the trees and raise up the filings. Doing both of these things would also mean cleeing out all of the filings in the project while components are replaced.
+
 ## Day Five:
 
+I spent the whole day today emptying out the filings of the project. 
