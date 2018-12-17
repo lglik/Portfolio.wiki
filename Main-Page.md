@@ -30,3 +30,5 @@
 [Week 15: 12/05/18 - 12/7/18](https://github.com/lglik/Portfolio/wiki/week-15-(Presentation-to-other-grades))
 
 [Week 16: 12/10/18 - 12/14/18](https://github.com/lglik/Portfolio/wiki/week-16)
+
+[Week 17: 12/17/18 - 12/21/18](https://github.com/lglik/Portfolio/wiki/week-17)
