@@ -9,7 +9,8 @@ An interesting idea I tried out was to place a small slim neodymium magnet insid
 
 ## Day Three:
 
-I started my day off with presenting to the Juniors again. I talked about my experience in Mechatronics, what senior year is like, and what the software development team does. 
+I started my day off with presenting to the Juniors again. I talked about my experience in Mechatronics, what senior year is like, and what the software development team does. Next, I tried out a new magnet which is the same magnet as the original one except it has a larger diameter. This magnet seemed to work somewhat better than the original one (more flings and greater movement). Another thing I tried out was to make a sheet of acrylic with a hole in it for the tree in that could be placed in the project to effectively raise up the floor of the project and the filings resting on. Doing so required clearing the filings completely out of the section of the project I was placing the acrylic on so that the acrylic could lay flat.
+
 
 ## Day Four:
 
