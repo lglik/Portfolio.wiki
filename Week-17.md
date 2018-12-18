@@ -1,9 +1,11 @@
 ### 12/17/18 - 12/21/18
 ## Day One:
 
+I enlisted the help of one of the design students in making an acrylic plate to go around all of the trees. We used calipers and the existing CAD file of the project to figure out what the dimensions for the plate should be. The other student used CAD to design and then a laser cutter to make the acrylic plate. I was able to get the plate to fit and the tolerances are pretty small which is nice so it fit quite snugly. The acrylic is very glossy and while there will be filings resting on top of it, there may still be some acrylic sticking through. I spent a few hours carefully painting the acrylic plate with some matte black paint. I had to use several coats of paint, but once it was dry, the plate blended nicely into the background.
 
 ## Day Two:
 
+I very carefully cleaned off 33 of the new magnets and the tops of the electromagnets with isopropyl alcohol. I then used super glue to attach these new magnets. 
 
 ## Day Three:
 
