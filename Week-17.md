@@ -5,7 +5,7 @@ I enlisted the help of one of the design students in making an acrylic plate to 
 
 ## Day Two:
 
-I very carefully cleaned off 33 of the new magnets and the tops of the electromagnets with isopropyl alcohol. I then used super glue to attach these new magnets. 
+I very carefully cleaned off 33 of the new magnets and the tops of the electromagnets with isopropyl alcohol. I then used super glue to attach these new magnets. Now that I had determined how to make the magnets to have the best possible effect, I needed to figure out what substance would work best. I had 5 different types of iron filings from different suppliers so I out the filings onto 5 separate trees and observed them. There were many characteristics to consider. Some trees were shinier, some moved more, some showed the EM field with more detail, etc. I also created as many mixtures of different filings as I could and observed those as well. I reached some preliminary conclusions but did not settle on any one mixture today.
 
 ## Day Three:
 
