@@ -23,3 +23,5 @@ The project with the new acrylic and the new magnets installed.
 
 ## Day Five:
 
+
+Settled on the silverish iron filings. I will need to clean off all the trees and make new trees with this type of filing. The battery voltage reader does not seem to be working correctly
