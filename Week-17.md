@@ -17,6 +17,9 @@ The project with the new acrylic and the new magnets installed.
 
 ## Day Three:
 
+I made some more mixtures of the iron filings today. All of these ferromagnetic substances were purchased last year to potentially be used on the project. One of the things I was mixing was synthetic ferrous oxide. It was a very fine powder that was extremely black, moldable, stuck to itself, and stained everything it touches. This synthetic dust was added
+
+The project shut off overnight and one of the batteries was completely drained which should not have happened. When I looked out the program's output, it kept thinking it was using the battery with the higher voltage. Eventually, the project had so little power that things just stopped working. 
 
 ## Day Four:
 
