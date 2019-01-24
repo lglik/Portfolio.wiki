@@ -1,0 +1,25 @@
+### 01/22/19 - 01/25/19
+## Day One:
+Thought I was pretty much there
+battery not being used dropped by one-volt when trees turned on which is weird
+used multimeter to investigate
+learned about and inspected voltage dividers
+weird ration thing
+everyone confused
+conducted poll
+made a small patch of the winning trees
+
+
+## Day Two:
+
+removed all old trees
+added new trees
+some magnets fell off, but I reglued
+
+## Day Three:
+
+
+## Day Four:
+
+
+
