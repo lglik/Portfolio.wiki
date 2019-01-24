@@ -36,3 +36,5 @@
 [Week 18: 01/07/19 - 01/11/19](https://github.com/lglik/Portfolio/wiki/week-18)
 
 [Week 19: 01/14/19 - 01/18/19](https://github.com/lglik/Portfolio/wiki/week-19)
+
+[Week 20: 01/22/19 - 01/25/19](https://github.com/lglik/Portfolio/wiki/week-20)
