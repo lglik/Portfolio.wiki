@@ -11,6 +11,7 @@ tried to write to registers directly
 kinda semi-worked
 would not work for project
 
+![Image 1](https://raw.github.com/lglik/Portfolio/master/images/_ReadCode.PNG)
 
 ## Day Three:
 
@@ -26,7 +27,7 @@ charged overnight
 ## Day Four:
 came in early to start test
 lasted 2 hours or so
-can change wiring to start faster
+can change wiring to charge faster
 can write timeout code
 
 ## Day Five:
