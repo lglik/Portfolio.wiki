@@ -19,21 +19,11 @@ I took a step back from trying to change the bits to think about what exactly I 
 
 ## Day Four:
 
-realized which file was correct one
-made changes
-numbers worked
-logic statements
-ran test
-semi-worked
-changed numbers
-charged overnight
-
-came in early to start test
-lasted 2 hours or so
-can change wiring to charge faster
-can write timeout code
+I put print(Adafruit_ADS1x15.__file__) to return the location of the ADS1x15 module that the code was using. The location returned was definitely no the location of the file I been editing. I made the same changes I had made in the other file, but this time these changes were actually reflected by the values of the bits in the register. The numbers output by my program seemed to actually be reflective of the real voltages this time. These numbers were much more consistent as well. Now that I was at least a little confident in the validity of the values I was getting I added in some code (pictured below) that would drain a battery, switch the other battery, and so on. The idea being that by the time one battery is drained the other would, hopefully, be fully charged. This is a better system that simply switching to whichever one has more voltage, because the batteries will maintain their better when they spend longer fully charged. I also made it so that there was code to exit the program if both batteries were drained. The reason that this code is necessary is that the project will keep running and drain the batteries to the point that they are permanently damaged.
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/battControl.PNG)
+
+The code to control which battery is used.
 
 ## Day Five:
 
