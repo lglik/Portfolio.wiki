@@ -18,8 +18,24 @@ some magnets fell off, but I reglued
 
 ## Day Three:
 
+added all new trees
 
 ## Day Four:
+
+voltages are ouput to csv file
+
+
+## Day Five:
+
+ran project overnight and got result
+made pretty plots
+need to determine at what voltage project stops working
+charged everything
+started tests again
+watched trees for movement
+used multi meter to check for accuracy
+
+
 
 
 
