@@ -1,6 +1,9 @@
 ### 01/22/19 - 01/25/19
 ## Day One:
-Thought I was pretty much there
+
+I was pretty happy since it seemed that I was basically at the point in which the batteries would be working correctly.  
+
+
 battery not being used dropped by one-volt when trees turned on which is weird
 used multimeter to investigate
 learned about and inspected voltage dividers
