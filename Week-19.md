@@ -13,7 +13,12 @@ The _read function in the ADS1015 library.
 
 ## Day Three:
 
-would not work for project
+I took a step back from trying to change the bits to think about what exactly I was trying to do. I realized that it really was not necessary or useful to be able to change the register by writing to it from the command because even if I was able to successfully, the code in the library would immediately change it back. Therefore, I would need to modify the code so as to pass different bits to the register when it runs. One of the parameter passed into an intermediary function in the library was "ADS1x15_CONFIG_MODE_SINGLE". I changed this to a different variable I found defined but not used else where in the code called "ADS1x15_CONFIG_MODE_SINGLE" on the theory that this would change the mode from single-shot to continuous. When I then ran my code the numbers did not change. It was certainly possible that changing to the continuous mode would not have changed anything, but upon using an i2cget, the register had not changed. I tried to change some other things in the code such as data rate, but none of these changes actually seemed to take affect when I looked at the register. It occurred to me that perhaps the ADS1x15 library I was editing was not actually the one being used by the code in the project.
+
+
+
+## Day Four:
+
 realized which file was correct one
 made changes
 numbers worked
@@ -23,7 +28,6 @@ semi-worked
 changed numbers
 charged overnight
 
-## Day Four:
 came in early to start test
 lasted 2 hours or so
 can change wiring to charge faster
