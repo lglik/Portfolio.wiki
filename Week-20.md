@@ -35,6 +35,10 @@ started tests again
 watched trees for movement
 used multi meter to check for accuracy
 
+Harlow said it was stopped at 12, but it worked at 11
+did not pause trees during switch, trees have error and stop
+made it so they stop, need to wait for charge, and test again.
+
 
 
 
