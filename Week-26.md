@@ -5,16 +5,16 @@ Continued to work or redoing wiring for battery system. I learned how to add a p
 
 ## Day Two:
 
-Absent.
+I finished making the wires that will go between each batteries to a relay. All of the rest of the wring that needs to be done is more complicated in that it will not simply be one wire going between two locations, but three or more relays or devices that need to be connected to each other. I worked with Mr. Harlow to figure out how to do this. We decided on using lug-nuts to make three-way connections. I'm waiting on conductive grease to screw the lug nuts together and continued stripping wires and crimping connectors to them in the meantime.
 
 ## Day Three:
 
-Absent.
+
 
 ## Day Four:
 
-Absent.
+
 
 ## Day Five:
 
-No School.
+
