@@ -15,6 +15,9 @@ I wanted Mr. Harlow to check my work on the schematic so I exported it and then 
 
 I began today to actually start to make physical changes to the wiring. I carefully pulled out/unplugged all the wires from the relays, making sure to keep them in such a way that I could tell where they used to be plugged in. While it might have been possible to use the same wires, I wanted to use wires that were exactly the right length to make the project as neat and tidy as possible. I found a box of wires, some of them crimped or in connectors, from when the Engineering Academy participated in FRC (FIRST Robotics Competition). Apparently, the robot had used many of the same connectors and wires that I would need to use which was very efficient. I decided that I would try to do all of the power wires first and do the ground and signal wires after that. I started cutting and crimping the first few wires.
 
+![Image 1](https://raw.github.com/lglik/Portfolio/master/images/BatteryConfig.png)
+
+The new schematic for the battery wiring.
 
 ## Day Five:
 
