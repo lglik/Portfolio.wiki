@@ -27,6 +27,4 @@ The dust and debris on a part of the project before it was cleaned.
 
 ## Day Five:
 
-Signal wires
-connected all the signal wires
-looked at grounds on other projects and possible grounding strip
+I decided to work on the signal wires next. With the old design, the signal wires did not all come from the same port since there were a bunch of different control signals used. With my design, there only needs to be one signal which is either on or off. I talked with Mr. Harlow about whether it would be better to move all the wires to the same port or keep it as it is and just modify the code, and he said that it would be fine to keep the wires the same. I did change which signal wires were plugged in where because the wires are different lengths and going to different locations. This was pretty quick so I also started to think about how to make the ground wires for the project and considered attaching all the grounds to an aluminum strip to connect them.
