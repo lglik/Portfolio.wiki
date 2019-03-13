@@ -13,20 +13,17 @@ The connector crimped to the ends of three wires to connect them using a fastene
 
 ## Day Three:
 
-Today I finished crimping on the connectorrs to the end of the six wires. They were connected as two groups of three. In each case, there were two batteries that went to one lead which was the load for the project. I first connected the wires to eachother lossely to make sure all the lengths were right and to figure out what angles to have between the wires. Then, once all the wires were carefully lined up. I put a small amount of conductive grease between each lead and then fastened the whole thing tightly. I also put shrink wrap over the whole junction. Beacuse the the large and awakwardly shaped conection, I had to use multiple pieces of shrink wrap and cut some shrink wrap into specific shapes. Once I had installed these wires, I was then finished with all of the power wires the battey charging system.
+Today I finished crimping on the connectors to the end of the six wires. They were connected as two groups of three. In each case, there were two batteries that went to one lead which was the load for the project. I first connected the wires to each other loosely to make sure all the lengths were right and to figure out what angles to have between the wires. Then, once all the wires were carefully lined up. I put a small amount of conductive grease between each lead and then fastened the whole thing tightly. I also put shrink wrap over the whole junction. Because the large and awkwardly shaped connection, I had to use multiple pieces of shrink wrap and cut some shrink wrap into specific shapes. Once I had installed these wires, I was then finished with all of the power wires the battery charging system.
 
 
 ## Day Four:
 
-cleaned dust out of the project at the shop
-redid a bunch of the wiring
-connected some signals
-multiple signals acting as the same?
-discussed how to connect all the grounds.
+The magnetic dancing trees project has been under construction for almost a year at this point. Recently, other students have been working on fitting pieces of acrylic to close up the project and make it sealed, but for the vast majority of the year, the project had been sitting in the open by the doorway to the room. The whole project was covered in quite a bit of dust and debris so I thought I would take advantage of the missing wires and removed batteries to clean the project. I had some students help me move the project to the back patio of the machine shop where I used compressed air to blow off the dust. I also worked for a bit on making the wiring for the 
+pi and I2C devices nicer. I also started to think about how to do the wiring for the ground and signal wires
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_8856.jpg)
 
-
+The dust and debris on a part of the project before it was cleaned.
 
 ## Day Five:
 
