@@ -9,7 +9,11 @@ Absent.
 
 ## Day Three:
 
+The next step of the project was to do the ground wires. with the new design, the whole charging system has a common ground. There were a couple of options for how to do this. A fastener and lug nut could be used like they were for the power wires, but this would be quite tricky and impractical since there are eight or so wires that need to be connected. As mentioned previously, another option would be an aluminum grounding strip, but since this strip would be mounted to an aluminum frame, the frame itself would become the ground which, when using DC is not a great idea. Therefore, if I wanted to use a grounding strip, I would have to figure out a way to insulate the aluminum strip from whatever I mount it to on the project. In the end, it was decided that I would connect all the ground wires to the ground ports of the fuse block. I also worked some more today and organizing the wires and I used some cable ties to move the monitor cables to the side of the project so they were not dangling down over everything.
 
+![Image 1](https://raw.github.com/lglik/Portfolio/master/images/IMG_8893.jpg)
+
+The cable ties holding the image and power cables for the monitor to the side.
 
 ## Day Four:
 
