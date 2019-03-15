@@ -17,7 +17,7 @@ The cable ties holding the image and power cables for the monitor to the side.
 
 ## Day Four:
 
-
+I continue to clean up the wires on the project. I removed the old wires that went to the amp since they do not do anything anymore. Mr. Harlow says that I had the right idea with the cable tie I used previously, but that I should switch it out for one that screws on instead of using adhesive. I worked some more on the grounding wires. I connected the wires from the fuse blocks to the grounding wires on the charger. Then I started working on the wires that will go between the grounds of the battery and the fuse blocks. These wires take some time because the metal piece that goes into the connector needs to be soldered on as opposed to crimping.
 
 ## Day Five:
 
