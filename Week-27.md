@@ -21,4 +21,8 @@ I continue to clean up the wires on the project. I removed the old wires that we
 
 ## Day Five:
 
+As of the end of today, I have completed and installed six of the eight ground wires. I also removed the old wires that went to the amp which did not do anything. I spent some more time organizing the wires and discussed with Mr. Harlow the idea of making acrylic plates to mount things on that would make the wiring more organized and look nicer. Once I finish the next two ground wires, I will be done with the wiring for the battery charging system. A lot of testing and checking will still need to be done before the new batteries are actually installed. I (as well as Mr. Harlow for some parts) recheck the schematic, check that my wiring matches the schematic, and then use a multimeter to perform continuity tests to make sure all of the connections and all of the wires actually work. 
 
+![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_8892.jpg)
+
+Four of the ground wires attached to one of the fuse blocks.
