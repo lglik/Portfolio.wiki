@@ -25,4 +25,4 @@ As of the end of today, I have completed and installed six of the eight ground w
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_8892.jpg)
 
-Four of the ground wires attached to one of the fuse blocks.
+Two of the ground wires attached to one of the fuse blocks.
