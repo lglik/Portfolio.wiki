@@ -9,7 +9,7 @@ Today I completed and installed the last of the eight ground wires. I am now don
 
 ## Day Three:
 
-
+Today, I went on a field trip with a few other students and teachers to the Montecito Bank and Trust Datacenter. We were toured around the facility and then given a very detailed run through on how their system works. Hearing about out the physical, electrical, and digital security was fascinating. Though I know most data centers won't be nearly as well funded and secure as a bank's, the tour certainly piqued my curiosity about computer security, server management, and IT work.
 
 ![Image 1](https://raw.github.com/lglik/Portfolio/master/images/IMG.jpg)
 
@@ -17,7 +17,7 @@ Today I completed and installed the last of the eight ground wires. I am now don
 
 ## Day Four:
 
-
+Today I made and installed new wires and connectors on the batteries so that each battery will be able to connect to the circuit individually. Mr. Harlow suggested that as a next step in my testing I should try to charge two of the batteries. I placed all four batteries in the project but I only plugged one pair in. I then powered up the project and told it to use the pair that was not plugged in and charge the other pair that is connected. I then used a multi meter to confirm that the batteries were actually being charged.
 
 ## Day Five:
 
