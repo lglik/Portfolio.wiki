@@ -21,7 +21,7 @@ Today I made and installed new wires and connectors on the batteries so that eac
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_9028.jpg)
 
-Just one pair of batteries plugged in and charging for testing.
+A single pair of batteries plugged in and charging for testing.
 
 ## Day Five:
 
