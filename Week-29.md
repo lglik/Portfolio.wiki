@@ -5,7 +5,7 @@ I crimped connectors onto the four new signals wires (two pairs of ground and po
 
 ![Image 1](https://raw.github.com/lglik/Portfolio/master/images/IMG_9399.jpg)
 
-The new signal wires and one of the two new relays.
+_The new signal wires and one of the two new relays._
 
 ## Day Two:
 
