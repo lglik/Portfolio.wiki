@@ -18,22 +18,41 @@
 [Week 09: 10/17/18 - 10/23/18](https://github.com/lglik/Portfolio/wiki/Week-9)
 
 [Week 10: 10/24/18 - 10/30/18](https://github.com/lglik/Portfolio/wiki/Week-10)
+
 [Week 11: 10/31/18 - 11/06/18](https://github.com/lglik/Portfolio/wiki/Week-11)
+
 [Week 12: 11/07/18 - 11/13/18](https://github.com/lglik/Portfolio/wiki/Week-12)
+
 [Week 13: 11/14/18 - 11/27/18](https://github.com/lglik/Portfolio/wiki/Week-13)
+
 [Week 14: 11/28/18 - 12/04/18](https://github.com/lglik/Portfolio/wiki/Week-14)
+
 [Week 15: 12/05/18 - 12/07/18](https://github.com/lglik/Portfolio/wiki/week-15-(Presentation-to-other-grades))
+
 [Week 16: 12/10/18 - 12/14/18](https://github.com/lglik/Portfolio/wiki/week-16)
+
 [Week 17: 12/17/18 - 12/21/18](https://github.com/lglik/Portfolio/wiki/week-17)
+
 [Week 18: 01/07/19 - 01/11/19](https://github.com/lglik/Portfolio/wiki/week-18)
+
 [Week 19: 01/14/19 - 01/18/19](https://github.com/lglik/Portfolio/wiki/week-19)
+
 [Week 20: 01/22/19 - 01/25/19](https://github.com/lglik/Portfolio/wiki/week-20)
+
 [Week 21: 01/28/19 - 02/01/19](https://github.com/lglik/Portfolio/wiki/week-21)
+
 [Week 22: 02/04/19 - 02/08/19](https://github.com/lglik/Portfolio/wiki/week-22)
+
 [Week 23: 02/11/19 - 02/15/19](https://github.com/lglik/Portfolio/wiki/week-23)
+
 [Week 24: 02/18/19 - 02/22/19](https://github.com/lglik/Portfolio/wiki/week-24)
+
 [Week 25: 02/25/19 - 03/01/19](https://github.com/lglik/Portfolio/wiki/week-25)
+
 [Week 26: 03/04/19 - 03/08/19](https://github.com/lglik/Portfolio/wiki/week-26)
+
 [Week 27: 03/11/19 - 03/15/19](https://github.com/lglik/Portfolio/wiki/week-27)
+
 [Week 28: 03/18/19 - 03/22/19](https://github.com/lglik/Portfolio/wiki/week-28)
+
 [Week 29: 04/01/19 - 04/05/19](https://github.com/lglik/Portfolio/wiki/week-29)
