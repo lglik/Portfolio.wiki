@@ -25,4 +25,4 @@ A single pair of batteries plugged in and charging for testing.
 
 ## Day Five:
 
-
+First, I made a new schematic that would allow all the batteries to be disconnected. I added in two more relays that intercept the load wires before they get to the project. The relays will be setup such that the load will be normally open so that when the pi loses power, the battteries will be disconnected from the load. I finished up the schematic and printed it out using the copy machine. I attached the two new relays to previouysly drilled locations on the mounts for the batteries. More signal wires are needed for the two new relays and those signal wires need to carry a different signal than the rest of the signal wires. Conveniently, I I was able to move the two wires that I had programmed to be the same signal as the third wire and attach those two wires to the two new relays. I still had to make new wires for the newly bereft relays. I cut 4 new wires (2 sets of power and ground) to length, stripped them, soldered them into the board with the other signal wires.
