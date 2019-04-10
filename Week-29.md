@@ -9,18 +9,19 @@ _The new signal wires and one of the two new relays._
 
 ## Day Two:
 
+stripped crimped and cut new power wires.
 
-
-
-
-
+did more testing
 
 ## Day Three:
 
+charged batteries
+thought about gui.
 
 ## Day Four:
 
-
+started on simple gui.
+started removing wires attached to old batteries.
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
 
@@ -28,3 +29,4 @@ _The new signal wires and one of the two new relays._
 
 ## Day Five:
 
+installed new batteries. Let project charge over weekend
