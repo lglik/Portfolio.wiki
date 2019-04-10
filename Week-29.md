@@ -30,3 +30,7 @@ The begging on the simply GUI screen with the tree widget from the advanced GUI.
 ## Day Five:
 
 installed new batteries. Let project charge over weekend
+
+![Image 3](https://raw.github.com/lglik/Portfolio/master/images/IMG_9407.jpg)
+
+One of the new batteries in the box it arrived in.
