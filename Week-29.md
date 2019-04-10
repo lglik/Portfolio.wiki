@@ -9,9 +9,8 @@ _The new signal wires and one of the two new relays._
 
 ## Day Two:
 
-stripped crimped and cut new power wires.
-
-did more testing
+Today I fished connecting the signal wires. This meant that all I had left to do to finish with the new wiring system was to find/make two power wires to go between the new relays and the the relays that used to connect directly to the load.
+stripped crimped and cut new power wires. I again brought out the bin with the old FRC wires and brought a longer wire over to my project and figured out where to cut it to form the correct length wires. I then stripped and crimped these wires and finally installed them. Like I did lat time when I thought I had finished the wiring, I had to use a multi meter to test that everything was connected correctly before plugging the batteries in. I checked that in one mode, one of the pairs of batteries was connected to each-other, the load, and not the charger and that the other batteries were only connected to the charger. Everything worked correctly in both modes.
 
 ## Day Three:
 
