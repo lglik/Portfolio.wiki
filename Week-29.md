@@ -23,9 +23,9 @@ thought about gui.
 started on simple gui.
 started removing wires attached to old batteries.
 
-![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
+![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_9404.jpg)
 
-
+The begging on the simply GUI screen with the tree widget from the advanced GUI.
 
 ## Day Five:
 
