@@ -24,7 +24,7 @@ started removing wires attached to old batteries.
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_9404.jpg)
 
-_The begging on the simply GUI screen with the tree widget from the advanced GUI._
+_The beginning on the simply GUI screen with the tree widget from the advanced GUI._
 
 ## Day Five:
 
