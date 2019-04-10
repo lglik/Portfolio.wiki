@@ -57,6 +57,6 @@
 
 [Week 29: 04/01/19 - 04/05/19](https://github.com/lglik/Portfolio/wiki/week-29)
 
-[Week 29: 04/08/19 - 04/12/19](https://github.com/lglik/Portfolio/wiki/week-30)
+[Week 30: 04/08/19 - 04/12/19](https://github.com/lglik/Portfolio/wiki/week-30)
 
 
