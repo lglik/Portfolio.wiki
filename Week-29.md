@@ -18,8 +18,7 @@ I finished testing that everything was connected correctly and matched the schem
 
 ## Day Four:
 
-started on simple gui.
-started removing wires attached to old batteries.
+I decided that the GUI really did need to be changed, but I did not want to significantly change the current GUI. Therefore, I created a new separate GUI that I planned to connect to the other GUI by way of a button in the corner of the screen that would allow the user to switch between "simple mode" and "advanced mode". While pre-made shows are all well and good, I thought that the pre-made show should retain some direct inter-activeness with the trees themselves. I decided to copy and move over the code for the array of tree buttons in the advanced mode. Long-term I had plans for further changing how the tree buttons worked, but in the meantime I just tried to get the same code working on a new screen which proved to be pretty difficult, but I was successful in the end. I also added the button to go between the GUIs.
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_9404.jpg)
 
