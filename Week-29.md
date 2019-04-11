@@ -14,6 +14,8 @@ stripped crimped and cut new power wires. I again brought out the bin with the o
 
 ## Day Three:
 
+I finished testing that everything was connected correctly and matched the schematic. I decided to hold off on installing the new batteries so that I could get a better comparison of the difference The next step was to see how long the batteries would last using the old batteries and the new wiring design. Therefore, I held off on installing the new batteries and instead plugged in the old ones to charge. While sitting there waiting for the batteries to charge I thought a little about the GUI. Currently the GUI allows users to design there own show, but the GUI and the process to do so is quite complex. Some children have refuse touch the project out of fear when I they see the GUI. Clearly something needs to change. I thought that a GUI with only a few buttons that each run a pre-made show would be much easier for small children to interact with and enjoy.
+
 charged batteries
 thought about gui.
 
