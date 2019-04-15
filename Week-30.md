@@ -18,6 +18,7 @@ Worked to reformat/condense code and make it more efficient.
 
 ## Day Four:
 
+condensed/reformed code more
 
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
@@ -26,4 +27,5 @@ Worked to reformat/condense code and make it more efficient.
 
 ## Day Five:
 
-
+made saving frames and many frame things work
+added timeout code
