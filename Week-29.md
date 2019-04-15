@@ -28,8 +28,6 @@ _The beginning on the simply GUI screen with the tree widget from the advanced G
 
 After testing the new wiring with the old batteries, I determined that the batteries did charge much faster and that the project could run for longer, but not as long as I had hoped. I then started the process of installing the new batteries. First, I had to unplug and remove the old batteries from the project. Then, I cut off all the shrink wrap surrounding the bolts attaching the wires to the batteries so that I could access them. I then very carefully disconnected the wires, making sure that I did not accidentally short the batteries. I unpackaged all of the new batteries. I had to throw away most off the old nuts, bolts, and washers since they were pretty corroded. Mr. Harlow suggested that I use conductive grease to prevent this corrosion with new batteries. Thankfully, the new batteries also came with new components for fastening wires to them. I shrink wrapped the junctions of the wires and the batteries and finally plugged the batteries into the project. I let them charge over the weekend so that they would be fully charged when I returned on Monday.
 
-installed new batteries. Let project charge over weekend
-
 ![Image 3](https://raw.github.com/lglik/Portfolio/master/images/IMG_9407.jpg)
 
 _One of the new batteries in the box it arrived in._
