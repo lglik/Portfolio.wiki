@@ -17,6 +17,7 @@ _The scene that explains electromagnets_
 
 ## Day Three:
 
+I continued to try to improve the GUI by asking people for their feedback on it. I approached students who had never interacted with my project before and asked them to use it. I observed them interact with the GUI and asked them questions about their experience afterward. Mostly. the feedback was positive. However, I did observe and find out a few things. People seemed to struggle to understand that they could swipe the trees on the design scene. I could have added more information in the instructions scene, but I wanted to find a way to communicate the swiping capabilities of the GUI without making the instructions even longer. I decided to use the kivy to have an animation move an icon of a finger across the trees.
 
 ## Day Four:
 
