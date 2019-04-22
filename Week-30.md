@@ -17,7 +17,11 @@ An issue I discovered while redesigning the design scene GUI was that the states
 
 ## Day Four:
 
+The discovery of the decrementing bug with when frames are saved brought to light a much larger issue. The code for the project is very long, and in many places, flawed, unnecessary or redundant. I had been putting off reformatting and rewriting a lot of the code for a long time. Nathan finally convinced me today to actually do it. I started off by removing code that did not do anything at all. For example, the code for all of the buttons I had removed and other code that Pycharm informed me would never be called. Some code, like that for the popup windows, I decided really wasn't necessary. There were over 300 lines of code dedicated to telling the user that they could not delete the current frame if there was only one frame. I also made it that so that instead of there being a magnetic tree button widget that would be used to make arrays and then displayed in many different scenes, I made a forest class that contained the code for the trees and could be given parameters to determine what pattern and how many buttons to display. I also moved some of the classes such as that of the forest and the design scene to a new file called designer that would deal with all things relating to designing the show and interacting with the hardware.
+
 condensed/reformed code
+
+
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
 
