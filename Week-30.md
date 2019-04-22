@@ -1,11 +1,13 @@
 ### 04/08/19 - 04/12/19
 ## Day One:
 
-continued work on simply gui. Shared simply gui. Destroyed simply gui. Started dumbing down advanced gui. 
+Today, I continued to work on the simple GUI. I finished copying over the array of magnetic tree buttons which took quite some time. I added in a button to go between the simple GUI and the advanced GUI. I made the project go to the simple GUI first since I reasoned that it would make more sense to have someone decide to do something more advanced than to not understand a complicated GUI. I added in four mock buttons for preset shows. I did not actually program any shows but just created the buttons so that I would have a screen that would work as a proof of concept.
 
-![Image 1](https://raw.github.com/lglik/Portfolio/master/images/IMG_9399.jpg)
+Started dumbing down advanced gui. 
 
-_The new signal wires and one of the two new relays._
+![Image 1](https://raw.github.com/lglik/Portfolio/master/images/IMG_9439.jpg)
+
+_The mock buttons on the simple GUI screen_
 
 ## Day Two:
 
