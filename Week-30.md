@@ -11,10 +11,11 @@ _The mock buttons on the simple GUI screen_
 
 I changed the default screen to be the more complicated GUI and removed the simple GUI button. I then started to plan on how to completely overhaul the GUI for the design scene. I displayed the GUI on the monitor and then used a dry-erase marker to map out the changes I wanted to make. I decided to remove the All On and All In buttons, because, while they are useful, I could remove them without actually losing any functionality. I also removed the randomize button since a random scene could be made quite easily by a user if they just move their finger randomly around the screen. I had never really understood the purpose of the save button since a user would always want to save their design, and if they didn't they could use the delete button. Therefore, I bound the functions associated with the save button, to the next frame, previous frame, and play show buttons. I also removed the reload frame button which as far as I can tell, did not do anything.
 
-worked to fix mirroring and decrementing issue
-
 ## Day Three:
 
+An issue I discovered while redesigning the design scene GUI was that the states of the trees were not being saved correctly. After some experimentation, I discovered that the tree number associated with each tree would decrement by one when the frame was first saved. Unless new changes were made, this warped frame would not change further. I spent quite some time trying to figure out what was causing this which was hard to do since over half of the code for the project access and/or modifies the frames. Eventually, I was able to track down the cause to three conditional statements, where the code they triggered would subtract one from the treenumber when copying the frame from a temprory array to the permanent array. I did not write this could and there were no comments so I have no idea why there was a -1 there and if it ever served a purpose. Once I removed the -1s, the was no longer an issue with how the frames were saved.
+
+worked to fix mirroring and decrementing issue
 Worked to reformat/condense code and make it more efficient.
 
 ## Day Four:
