@@ -23,8 +23,9 @@ I continued to try to improve the GUI by asking people for their feedback on it.
 
 Today I started to work on the Schlieren effect project. This project runs off of an Arduino Mega and an Arduino multi-interface board. My job with this project is to program the Arduino to send PWM signals and receive input from sensors. This project does not have a GUI, so all of the code I will be doing will be back-end coding. I had to spend a lot of time refamiliarizing myself with Arduino's and the Arduino variant of the C programming language. I created a new file for the project and was able to turn on the LED that gets reflected in the mirror. I also was able to send a PWM signal to control both of the fans for the hot and the cold plates. I tried to send a PWM signal to the component that controls the temperature, but I realized that I would need a specific library for the motor controllers.
 
-![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
+![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_9472.jpg)
 
+_The Schlieren Effect Project_
 
 ## Day Five:
 
