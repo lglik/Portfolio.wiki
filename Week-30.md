@@ -15,13 +15,9 @@ I changed the default screen to be the more complicated GUI and removed the simp
 
 An issue I discovered while redesigning the design scene GUI was that the states of the trees were not being saved correctly. After some experimentation, I discovered that the tree number associated with each tree would decrement by one when the frame was first saved. Unless new changes were made, this warped frame would not change further. I spent quite some time trying to figure out what was causing this which was hard to do since over half of the code for the project access and/or modifies the frames. Eventually, I was able to track down the cause to three conditional statements, where the code they triggered would subtract one from the treenumber when copying the frame from a temprory array to the permanent array. I did not write this could and there were no comments so I have no idea why there was a -1 there and if it ever served a purpose. Once I removed the -1s, the was no longer an issue with how the frames were saved.
 
-worked to fix mirroring and decrementing issue
-Worked to reformat/condense code and make it more efficient.
-
 ## Day Four:
 
-condensed/reformed code more
-
+condensed/reformed code
 
 ![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
 
