@@ -19,17 +19,7 @@ An issue I discovered while redesigning the design scene GUI was that the states
 
 The discovery of the decrementing bug with when frames are saved brought to light a much larger issue. The code for the project is very long, and in many places, flawed, unnecessary or redundant. I had been putting off reformatting and rewriting a lot of the code for a long time. Nathan finally convinced me today to actually do it. I started off by removing code that did not do anything at all. For example, the code for all of the buttons I had removed and other code that Pycharm informed me would never be called. Some code, like that for the popup windows, I decided really wasn't necessary. There were over 300 lines of code dedicated to telling the user that they could not delete the current frame if there was only one frame. I also made it that so that instead of there being a magnetic tree button widget that would be used to make arrays and then displayed in many different scenes, I made a forest class that contained the code for the trees and could be given parameters to determine what pattern and how many buttons to display. I also moved some of the classes such as that of the forest and the design scene to a new file called designer that would deal with all things relating to designing the show and interacting with the hardware.
 
-condensed/reformed code
-
-
-
-![Image 2](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
-
-
-
 ## Day Five:
 
+I rewrote the ramp.py file that controls the motor controllers for the electromagnets. I got rid of much of the code by having each tree have a position, goal position, and velocity value stored in an array. The calls to change the state of the tree would now simply change the goal position. Every set interval of preset time, each try would move a set amount towards their goal position if they were not already there. Besides shortening the code, these changes also made the trees all change seemingly at the same time. At least that's what it looks like anyways. I decided to also create a way for the project to timeout to save power and ensure that a new user would start interacting with the project on the design scene.
 I created a new screen class called timeout that had a on_touch method that would reset the variable that stores the time since the last touch. If the value stored in this variable exceeds a preset value, other code could be triggered. For now, I was not sure what the timeout code would do when triggered so I just made it set the current scene to be the start scene. To make it so that this timeout class is active on every screen, I made each screen extend the timeout screen.
-
-made saving frames and many frame things work
-added timeout code
