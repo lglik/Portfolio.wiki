@@ -7,11 +7,9 @@ I continued to work on the Schlieren Effect project today. I worked on getting i
 
 Getting the sensors mounted correctly and working for the Schlieren Effect was pretty low priority and not likely to get done soon so I made the code ready for working sensors and moved on. I committed by code for the project and then went to see what other projects I could help with.I was assigned to help with the Rube Goldberg Gumball Vending project. The first step with this project since it was still in its early stages was to assemble and install the electronics. I checked that the list of electronics made sense for the the project. I wanted to get started on installing the electronics, but the thing they needed to be mounted to had not been designed or manufactured yet. Since it did not seem likely that the plate for mounting the electronics would be ready today, I spent some time commenting code for both the Magnetic Trees and Schlieren Effect Project. On a somewhat unrelated note, I discovered that the Magnetic Trees project can run indefinitely if it is on the starts scene which it will be most of the time because of the timeout code I wrote so that is very good.
 
-![Image 1](https://raw.github.com/lglik/Portfolio/master/images/IMG_.jpg)
-
 ## Day Three:
 
-
+Absent.
 
 ## Day Four:
 
