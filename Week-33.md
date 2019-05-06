@@ -9,10 +9,8 @@ I downloaded the Arduino IDE and used the Serialmaster library to set up some co
 
 ## Day Three:
 
-Found an existing library.
-Installed it.
-got stepper working.
-Communication not working.
+I learned from Mr. Harlow that there was already a library for using Stepper motors with the Arduino Mega. He pointed out that although the library was made for a different shield, it is quite likely that the shield I have was designed to be compatible with this library and use the same ports. Using the ports I documented yesterday, I was able to confirm that the library would work with my hardware. I installed the library and then was able to use it control a stepper motor. I then wrote some code that would allow a call to "release gumballs" from the Pi cause the Arduino to have the stepper execute a series of actions. When I came back later in the day, I kept getting an issue where PyCharm said that it was the Arduino did not have an "echo" function. I was eventually able to figure out that this error was cauased by the initilization output failing due to the pi not being able to connect to the Arduino.
+
 Tried switching out many things.
 
 ## Day Four:
