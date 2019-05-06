@@ -5,10 +5,7 @@ I finished up the electrical panel for the Rube Goldberg Vending Machine project
 
 ## Day Two:
 
-controlled Arduino from Pi.
-Figured out how to use limit switch.
-Tried to use servo.
-Mapped ports.
+I downloaded the Arduino IDE and used the Serialmaster library to set up some code to upload to the Arduino to make is slaved to the Pi. I was successfully able to get the Arduino to echo back messages through the Pi. I tried to figure out how to connect to the ports on the stepper shield next. The sensor ports were very easy since the port on the Arduino board they were connected to was printed next to them. However, the stepper ports did not have any info written next to them and were hooked up to multiple Arduino ports. I hooked up a limit switch to one of the sensor ports and then wrote code that would execute on the Pi and would read the sensor input on the Arduino. I was able to correctly read the sensor inputs and have the Pi output the state of a limit switch. I realized that in order to use the stepper motors I would need to know which pins on the Arduino are connected to the enable, direction, and step pins. I pulled up the schematics for the stepper shield and for the Arduino and mapped out all the pins for each of the six stepper motor ports.
 
 ## Day Three:
 
