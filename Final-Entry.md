@@ -22,8 +22,19 @@ I also made a working admin screen that allows the user to manual control much o
 I am very proud of the work I did with this project. Four days ago, I plugged in my project to the wall and have not touched it since. It has not gone through four days of schoolchildren using it without a single bug or any other issue. Seeing this project that I have put SO many hours into work so well is extremely gratifying. The skills and knowledge I have learned along the way have also been invaluable.
 
 ## Schlieren Effect
+### Software
 
+I wrote code in the Arduino to control the point-source LED, and to make the fans on the Peltier devices be on constantly at full power. I also experimented extensively with how much power to send to the Peltier devices so that the hot and cold plates on the top of the project would be the right temperature.
+
+### Final Thoughts
+I only spent a few days on this project since the wiring was already completed and there was very minimal programming to do, but it was still quite fun to work on a different project, especially one so cool!
 
 ## Rube Goldberg Gumball Vending Machine
 
-rgae
+### Software
+
+Successfully slaved an Arduino to a Pi so that I could program on the Pi but still use all the Arduino hardware. I was able to successfully control the stepper motors from the Pi and have the stepper motors turn worm gears to pick up the gumballs based on hypothetical sensor input. I tested out the servos and identified, and installed libraries for almost all of the hardware on the project.
+
+### Final Thoughts
+
+I wish I had been able to start working on this project sooner since I would have loved to bring the project up to MVP (minimum viable product). Unfortunately, I only had a few days in total to work on it, but I do feel that I was able to lay a solid groundwork for whoever programs it next year.
